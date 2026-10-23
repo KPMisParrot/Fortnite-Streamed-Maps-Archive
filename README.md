@@ -46,6 +46,13 @@ If you have anything that isn't listed on here you can message me on Discord "ka
 | Reload (All Maps)        	 |  xxxxxxx	   	 | ++Fortnite+Release-40.41     |		[Download](https://cdn.cousincz.com/ReloadMaps-4041) |
 | Reload (All Maps)        	 |  xxxxxxx	   	 | ++Fortnite+Release-41.00     |		[Download](https://cdn.cousincz.com/ReloadMaps-4100) |
 | Reload (All Maps)        	 |  xxxxxxx	   	 | ++Fortnite+Release-41.10     |		[Download](https://cdn.cousincz.com/ReloadMaps-4110) |
+| Reload (All Maps)        	 |  xxxxxxx	   	 | ++Fortnite+Release-41.20     |		[Download](https://cdn.cousincz.com/cdn/ReloadMaps-4120) |
+| Reload (All Maps)        	 |  xxxxxxx	   	 | ++Fortnite+Release-41.30     |		[Download](https://cdn.cousincz.com/cdn/ReloadMaps-4130) |
+| Reload (All Maps)        	 |  xxxxxxx	   	 | ++Fortnite+Release-42.00     |		[Download](https://cdn.cousincz.com/cdn/ReloadMaps-4200) |
+| Reload (All Maps)        	 |  xxxxxxx	   	 | ++Fortnite+Release-42.10     |		[Download](https://cdn.cousincz.com/cdn/ReloadMaps-4210) |
+| Reload (All Maps)        	 |  xxxxxxx	   	 | ++Fortnite+Release-42.20     |		[Download](https://cdn.cousincz.com/cdn/ReloadMaps-4220) |
+| Reload (All Maps)        	 |  xxxxxxx	   	 | ++Fortnite+Release-42.30     |		[Download](https://cdn.cousincz.com/cdn/ReloadMaps-4230) |
+| Reload (All Maps)        	 |  xxxxxxx	   	 | ++Fortnite+Release-42.40     |		[Download](https://cdn.cousincz.com/cdn/ReloadMaps-4240) |
 
 # Reload - Notes:
 Epic Started Streaming Reload Maps from the Servers in v32.00 with the Release of Reload Oasis.
@@ -142,6 +149,14 @@ Another Map is in Development Codenamed "CloudBerry" # Scrapped
 | Blitz (All Maps)        	 |  xxxxxxx	   	 | ++Fortnite+Release-40.41     |		[Download](https://cdn.cousincz.com/BlitzPack-4041) |
 | Blitz (All Maps)        	 |  xxxxxxx	   	 | ++Fortnite+Release-41.00     |		[Download](https://cdn.cousincz.com/BlitzPack-4100) |
 | Blitz (All Maps)        	 |  xxxxxxx	   	 | ++Fortnite+Release-41.10     |		[Download](https://cdn.cousincz.com/BlitzPack-4110) |
+| Blitz (All Maps)        	 |  xxxxxxx	   	 | ++Fortnite+Release-41.20     |		[Download](https://cdn.cousincz.com/BlitzPack-4120) |
+| Blitz (All Maps)        	 |  xxxxxxx	   	 | ++Fortnite+Release-41.30     |		[Download](https://cdn.cousincz.com/cdn/BlitzPack-4130) |
+| Blitz (All Maps)        	 |  xxxxxxx	   	 | ++Fortnite+Release-42.00     |		[Download](https://cdn.cousincz.com/cdn/BlitzPack-4200) |
+| Blitz (All Maps)        	 |  xxxxxxx	   	 | ++Fortnite+Release-42.10     |		[Download](https://cdn.cousincz.com/cdn/BlitzPack-4210) |
+| Blitz (All Maps)        	 |  xxxxxxx	   	 | ++Fortnite+Release-42.20     |		[Download](https://cdn.cousincz.com/cdn/BlitzPack-4220) |
+| Blitz (All Maps)        	 |  xxxxxxx	   	 | ++Fortnite+Release-42.30     |		[Download](https://cdn.cousincz.com/cdn/BlitzPack-4230) |
+| Blitz (All Maps)        	 |  xxxxxxx	   	 | ++Fortnite+Release-42.40     |		[Download](https://cdn.cousincz.com/cdn/BlitzPack-4240) |
+
 
 # Blitz Royale - Notes:
 Blitz Royale Released with the v36.10 Update.
@@ -196,6 +211,13 @@ Starfall Island in 39.00 (12-4-25)
 | All Ballistic Maps        	 |  xxxxxxx	   	 | ++Fortnite+Release-40.41	    |		[Download](https://cdn.cousincz.com/BallisticMaps-4041) |
 | All Ballistic Maps        	 |  xxxxxxx	   	 | ++Fortnite+Release-41.00     |		[Download](https://cdn.cousincz.com/BallisticMaps-4100) |
 | All Ballistic Maps        	 |  xxxxxxx	   	 | ++Fortnite+Release-41.10     |		[Download](https://cdn.cousincz.com/BallisticMaps-4110) |
+| All Ballistic Maps        	 |  xxxxxxx	   	 | ++Fortnite+Release-41.20     |		[Download](https://cdn.cousincz.com/BallisticMaps-4120) |
+| All Ballistic Maps        	 |  xxxxxxx	   	 | ++Fortnite+Release-41.30     |		[Soon] |
+| All Ballistic Maps        	 |  xxxxxxx	   	 | ++Fortnite+Release-42.00     |		[Soon] |
+| All Ballistic Maps        	 |  xxxxxxx	   	 | ++Fortnite+Release-42.10     |		[Soon] |
+| All Ballistic Maps        	 |  xxxxxxx	   	 | ++Fortnite+Release-42.20     |		[Soon] |
+| All Ballistic Maps        	 |  xxxxxxx	   	 | ++Fortnite+Release-42.30     |		[Soon] |
+| All Ballistic Maps        	 |  xxxxxxx	   	 | ++Fortnite+Release-42.40     |		[Download](https://cdn.cousincz.com/cdn/BallisticMaps-4240) |
 
 # Ballistic - Notes:
 Skyline 10 added in v33.10
