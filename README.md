@@ -212,11 +212,11 @@ Starfall Island in 39.00 (12-4-25)
 | All Ballistic Maps        	 |  xxxxxxx	   	 | ++Fortnite+Release-41.00     |		[Download](https://cdn.cousincz.com/BallisticMaps-4100) |
 | All Ballistic Maps        	 |  xxxxxxx	   	 | ++Fortnite+Release-41.10     |		[Download](https://cdn.cousincz.com/BallisticMaps-4110) |
 | All Ballistic Maps        	 |  xxxxxxx	   	 | ++Fortnite+Release-41.20     |		[Download](https://cdn.cousincz.com/BallisticMaps-4120) |
-| All Ballistic Maps        	 |  xxxxxxx	   	 | ++Fortnite+Release-41.30     |		[Soon] |
-| All Ballistic Maps        	 |  xxxxxxx	   	 | ++Fortnite+Release-42.00     |		[Soon] |
-| All Ballistic Maps        	 |  xxxxxxx	   	 | ++Fortnite+Release-42.10     |		[Soon] |
-| All Ballistic Maps        	 |  xxxxxxx	   	 | ++Fortnite+Release-42.20     |		[Soon] |
-| All Ballistic Maps        	 |  xxxxxxx	   	 | ++Fortnite+Release-42.30     |		[Soon] |
+| All Ballistic Maps        	 |  xxxxxxx	   	 | ++Fortnite+Release-41.30     |		[Download](https://cdn.cousincz.com/cdn/BallisticMaps-4130) |
+| All Ballistic Maps        	 |  xxxxxxx	   	 | ++Fortnite+Release-42.00     |		[Download](https://cdn.cousincz.com/cdn/BallisticMaps-4200) |
+| All Ballistic Maps        	 |  xxxxxxx	   	 | ++Fortnite+Release-42.10     |		[Download](https://cdn.cousincz.com/cdn/BallisticMaps-4210) |
+| All Ballistic Maps        	 |  xxxxxxx	   	 | ++Fortnite+Release-42.20     |		[Download](https://cdn.cousincz.com/cdn/BallisticMaps-4220) |
+| All Ballistic Maps        	 |  xxxxxxx	   	 | ++Fortnite+Release-42.30     |		[Download](https://cdn.cousincz.com/cdn/BallisticMaps-4230) |
 | All Ballistic Maps        	 |  xxxxxxx	   	 | ++Fortnite+Release-42.40     |		[Download](https://cdn.cousincz.com/cdn/BallisticMaps-4240) |
 
 # Ballistic - Notes:
